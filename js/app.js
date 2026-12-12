@@ -27,7 +27,7 @@
       eyebrow: '01 · Personas & Mascotas',
       title: 'Piezas Personalizadas',
       description:
-        'Transformamos fotografías de personas, parejas, familias y mascotas en piezas físicas impresas en 3D y pintadas a mano.',
+        'Transformamos fotografías de personas, parejas y mascotas en figuras 3D pintadas a mano.',
       chips: ['Estilo Hirono', 'Estilo Chibi', 'Estilo Funko', 'Estilo Real'],
       whatsappMessage:
         'Hola Crearts, quiero cotizar una pieza personalizada en 3D (personas o mascotas).',
@@ -36,7 +36,7 @@
       eyebrow: '02 · Coleccionismo',
       title: 'Cultura Pop',
       description:
-        'Piezas de exhibición inspiradas en cine, anime y videojuegos, con acabados metálicos, texturizados y modelado bajo pedido.',
+        'Figuras de exhibición de cine, anime y videojuegos con acabados metálicos y pedidos a medida.',
       chips: ['Stitch', 'The Mandalorian', 'Halo', 'Hello Kitty', 'Bajo pedido'],
       whatsappMessage:
         'Hola Crearts, me interesa cotizar una figura de colección de Cultura Pop en 3D.',
@@ -45,7 +45,7 @@
       eyebrow: '03 · Regalos Corporativos',
       title: 'Identidad de Marca & NFC',
       description:
-        'Tarjetas empresariales rígidas con relieve 3D y chip NFC integrado, llaveros con QR y souvenirs corporativos a medida.',
+        'Tarjetas rígidas con relieve 3D y chip NFC integrado, llaveros con QR y souvenirs corporativos.',
       chips: ['Tarjetas NFC 3D', 'Llaveros & Souvenirs', 'Portalápices', 'Lotes a medida'],
       whatsappMessage:
         'Hola Crearts, quiero cotizar tarjetas con NFC o regalos corporativos para mi marca.',
@@ -135,25 +135,25 @@
     const chipsHtml = item.chips.map((c) => `<span class="chip">${c}</span>`).join('');
 
     servicePanel.innerHTML = `
-      <div class="flex items-start justify-between gap-2">
+      <div class="flex items-center justify-between gap-2">
         <div>
-          <span class="text-[10px] font-bold tracking-[0.16em] uppercase text-crearts-sky">${item.eyebrow}</span>
-          <h3 class="font-display text-base font-bold text-crearts-primary mt-0.5">${item.title}</h3>
+          <span class="text-[9.5px] font-bold tracking-[0.14em] uppercase text-crearts-sky">${item.eyebrow}</span>
+          <h3 class="font-display text-sm font-bold text-crearts-primary leading-tight">${item.title}</h3>
         </div>
+        <a
+          href="${waUrl}"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-crearts-primary/10 text-[10.5px] font-bold text-crearts-primary hover:bg-crearts-primary hover:text-white transition-colors shrink-0"
+        >
+          Cotizar
+          <svg class="w-3 h-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M5 12h14M13 5l7 7-7 7" />
+          </svg>
+        </a>
       </div>
-      <p class="mt-1.5 text-xs leading-relaxed text-slate-600">${item.description}</p>
-      <div class="mt-3 flex flex-wrap gap-1.5">${chipsHtml}</div>
-      <a
-        href="${waUrl}"
-        target="_blank"
-        rel="noopener noreferrer"
-        class="mt-3.5 inline-flex items-center gap-1.5 text-xs font-bold text-crearts-primary hover:text-crearts-emerald transition-colors"
-      >
-        Cotizar esta línea por WhatsApp
-        <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-          <path d="M5 12h14M13 5l7 7-7 7" />
-        </svg>
-      </a>
+      <p class="mt-1 text-[11px] leading-snug text-slate-600">${item.description}</p>
+      <div class="mt-2 flex flex-wrap gap-1">${chipsHtml}</div>
     `;
   }
 

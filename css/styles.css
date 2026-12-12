@@ -16,54 +16,30 @@
   --crearts-sky: #38b6ff;
 }
 
-/* Serene Atmospheric Brand Backdrop */
+/* Uniform Crearts Brand Green Viewport (Zero Scroll Fit) */
+html,
 body {
-  background:
-    radial-gradient(circle at 12% 10%, rgba(56, 182, 255, 0.14), transparent 40%),
-    radial-gradient(circle at 88% 85%, rgba(15, 71, 75, 0.2), transparent 45%),
-    linear-gradient(155deg, #0b3438 0%, #0f474b 48%, #16595e 100%);
-  position: relative;
-  overflow-x: hidden;
-}
-
-.bg-ambient {
-  position: fixed;
-  inset: 0;
-  pointer-events: none;
-  z-index: 0;
+  height: 100%;
+  width: 100%;
+  margin: 0;
+  background-color: var(--crearts-primary);
   overflow: hidden;
+  box-sizing: border-box;
 }
 
-.ambient-orb {
-  position: absolute;
-  border-radius: 9999px;
-  filter: blur(70px);
-  opacity: 0.42;
+/* Smooth compact scaling for extra-short screens so nothing ever clips or scrolls */
+@media (max-height: 660px) {
+  .card-shell {
+    transform: scale(0.92);
+    transform-origin: center center;
+  }
 }
 
-.orb-1 {
-  width: 340px;
-  height: 340px;
-  top: -110px;
-  left: -80px;
-  background: #38b6ff;
-}
-
-.orb-2 {
-  width: 380px;
-  height: 380px;
-  bottom: -140px;
-  right: -100px;
-  background: #1a8a7d;
-}
-
-.orb-3 {
-  width: 220px;
-  height: 220px;
-  top: 42%;
-  right: 12%;
-  background: #477073;
-  opacity: 0.25;
+@media (max-height: 590px) {
+  .card-shell {
+    transform: scale(0.84);
+    transform-origin: center center;
+  }
 }
 
 /* Main Card Shell */
@@ -159,9 +135,9 @@ body {
 .chip {
   display: inline-flex;
   align-items: center;
-  padding: 0.25rem 0.65rem;
+  padding: 0.18rem 0.55rem;
   border-radius: 9999px;
-  font-size: 11px;
+  font-size: 10px;
   font-weight: 600;
   color: var(--crearts-primary);
   background: #ffffff;

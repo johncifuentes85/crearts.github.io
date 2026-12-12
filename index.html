@@ -55,38 +55,31 @@
   <!-- Custom CSS -->
   <link rel="stylesheet" href="css/styles.css" />
 </head>
-<body class="font-sans text-crearts-dark antialiased min-h-screen flex flex-col items-center justify-center py-4 px-3 sm:py-8 sm:px-4 selection:bg-crearts-primary selection:text-white">
-
-  <!-- Ambient Background Layers -->
-  <div class="bg-ambient" aria-hidden="true">
-    <div class="ambient-orb orb-1"></div>
-    <div class="ambient-orb orb-2"></div>
-    <div class="ambient-orb orb-3"></div>
-  </div>
+<body class="font-sans text-crearts-dark antialiased h-[100dvh] w-full overflow-hidden flex items-center justify-center p-2.5 sm:p-4 selection:bg-crearts-primary selection:text-white">
 
   <!-- Main Virtual Business Card -->
-  <main id="businessCard" class="card-shell relative w-full max-w-[430px] bg-white rounded-[30px] shadow-card overflow-hidden">
+  <main id="businessCard" class="card-shell relative w-full max-w-[420px] bg-white rounded-[26px] shadow-card overflow-hidden flex flex-col">
 
     <!-- Portfolio Signature 3-Tone Top Accent Bar -->
-    <div class="flex h-2 w-full" aria-hidden="true">
+    <div class="flex h-1.5 w-full shrink-0" aria-hidden="true">
       <div class="w-[56%] bg-crearts-primary"></div>
       <div class="w-[29%] bg-crearts-sage"></div>
       <div class="w-[15%] bg-crearts-sky"></div>
     </div>
 
     <!-- Hero Header with Watercolor Elephant Artwork -->
-    <header class="relative h-52 overflow-hidden bg-gradient-to-b from-crearts-mint/70 via-white to-white">
+    <header class="relative h-24 sm:h-28 shrink-0 overflow-hidden bg-gradient-to-b from-crearts-mint/70 via-white to-white">
       <img
         src="assets/elephant-splash.jpg"
         alt="Arte acuarela elefante Crearts"
         class="hero-art w-full h-full object-cover object-center opacity-90 select-none pointer-events-none"
       />
-      <div class="absolute inset-0 bg-gradient-to-t from-white via-white/30 to-crearts-primary/15"></div>
+      <div class="absolute inset-0 bg-gradient-to-t from-white via-white/35 to-crearts-primary/15"></div>
 
       <!-- Top Floating Controls -->
-      <div class="absolute top-3.5 left-4 right-4 flex items-center justify-between z-10">
-        <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-crearts-primary/90 backdrop-blur-md text-white text-[11px] font-semibold tracking-wider uppercase shadow-sm">
-          <svg class="w-3.5 h-3.5 text-crearts-sky" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <div class="absolute top-2.5 left-3.5 right-3.5 flex items-center justify-between z-10">
+        <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-crearts-primary/95 text-white text-[10px] font-semibold tracking-wider uppercase shadow-sm">
+          <svg class="w-3 h-3 text-crearts-sky" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <path d="M6 8.32a7.43 7.43 0 0 1 0 7.36" />
             <path d="M9.46 6.21a11.76 11.76 0 0 1 0 11.58" />
             <path d="M12.91 4.1a15.91 15.91 0 0 1 .01 15.8" />
@@ -95,15 +88,15 @@
           Tarjeta Digital
         </span>
 
-        <div class="flex items-center gap-2">
+        <div class="flex items-center gap-1.5">
           <button
             type="button"
             data-open-qr
             title="Ver código QR"
             aria-label="Ver código QR de la tarjeta"
-            class="icon-glass-btn w-9 h-9 rounded-full flex items-center justify-center text-crearts-primary hover:bg-crearts-primary hover:text-white transition-all duration-200 cursor-pointer"
+            class="icon-glass-btn w-8 h-8 rounded-full flex items-center justify-center text-crearts-primary hover:bg-crearts-primary hover:text-white transition-all duration-200 cursor-pointer"
           >
-            <svg class="w-[18px] h-[18px]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <rect x="3" y="3" width="7" height="7" rx="1" />
               <rect x="14" y="3" width="7" height="7" rx="1" />
               <rect x="3" y="14" width="7" height="7" rx="1" />
@@ -116,9 +109,9 @@
             data-open-share
             title="Compartir tarjeta"
             aria-label="Compartir tarjeta virtual"
-            class="icon-glass-btn h-9 px-3.5 rounded-full flex items-center gap-1.5 text-xs font-semibold text-crearts-primary hover:bg-crearts-primary hover:text-white transition-all duration-200 cursor-pointer"
+            class="icon-glass-btn h-8 px-3 rounded-full flex items-center gap-1.5 text-[11px] font-semibold text-crearts-primary hover:bg-crearts-primary hover:text-white transition-all duration-200 cursor-pointer"
           >
-            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <circle cx="18" cy="5" r="3" />
               <circle cx="6" cy="12" r="3" />
               <circle cx="18" cy="19" r="3" />
@@ -131,11 +124,11 @@
       </div>
     </header>
 
-    <!-- Brand Identity Section -->
-    <section class="relative px-6 pb-6 -mt-16 text-center">
+    <!-- Brand Identity & Content Section -->
+    <section class="relative px-5 pb-4 -mt-11 text-center flex flex-col">
       <!-- Circular Logo Badge -->
-      <div class="relative inline-block mb-3.5 animate-pop">
-        <div class="logo-ring w-28 h-28 rounded-full p-1 bg-white shadow-pill mx-auto">
+      <div class="relative inline-block mx-auto mb-2 animate-pop">
+        <div class="logo-ring w-20 h-20 rounded-full p-1 bg-white shadow-pill mx-auto">
           <img
             src="assets/logo-crearts.png"
             alt="Logo oficial de Crearts"
@@ -143,50 +136,50 @@
           />
         </div>
         <span
-          class="absolute bottom-1.5 right-1.5 w-6 h-6 rounded-full bg-emerald-500 border-[3px] border-white flex items-center justify-center shadow-sm"
+          class="absolute bottom-1 right-1 w-5 h-5 rounded-full bg-emerald-500 border-[2.5px] border-white flex items-center justify-center shadow-sm"
           title="Disponible para pedidos"
         >
-          <span class="w-2 h-2 rounded-full bg-white animate-pulse"></span>
+          <span class="w-1.5 h-1.5 rounded-full bg-white animate-pulse"></span>
         </span>
       </div>
 
       <!-- Brand Name & Tagline -->
       <div class="animate-fade-up delay-1">
-        <h1 class="font-display text-3xl font-extrabold tracking-tight text-crearts-primary">
+        <h1 class="font-display text-2xl font-extrabold tracking-tight text-crearts-primary leading-none">
           CREARTS
         </h1>
-        <p class="mt-1 text-sm font-semibold text-crearts-sage tracking-wide">
+        <p class="mt-1 text-xs font-semibold text-crearts-sage tracking-wide">
           Imaginación <span class="text-crearts-sky">+</span> Impresión 3D <span class="text-crearts-sky">+</span> Ambientes Pro
         </p>
-        <p class="mt-2.5 text-[13px] leading-relaxed text-slate-600 max-w-[330px] mx-auto">
+        <p class="mt-1 text-[11.5px] leading-snug text-slate-600 max-w-[330px] mx-auto">
           Figuras personalizadas pintadas a mano, piezas de colección, tarjetas con NFC y souvenirs a medida.
         </p>
       </div>
 
       <!-- Primary Contact Buttons -->
-      <div class="mt-6 space-y-3 animate-fade-up delay-2">
+      <div class="mt-3.5 space-y-2 animate-fade-up delay-2">
         <!-- WhatsApp Primary CTA -->
         <a
           id="whatsappMainLink"
           href="https://wa.me/573023240333?text=Hola%20Crearts%2C%20vi%20tu%20tarjeta%20virtual%20y%20me%20gustar%C3%ADa%20cotizar%20una%20pieza%20en%203D."
           target="_blank"
           rel="noopener noreferrer"
-          class="action-card group relative flex items-center justify-between w-full p-3.5 rounded-2xl bg-gradient-to-r from-crearts-primary via-[#13595d] to-crearts-emerald text-white shadow-pill hover:shadow-lg transition-all duration-300 overflow-hidden"
+          class="action-card group relative flex items-center justify-between w-full px-3 py-2.5 rounded-xl bg-gradient-to-r from-crearts-primary via-[#13595d] to-crearts-emerald text-white shadow-pill hover:shadow-lg transition-all duration-300 overflow-hidden"
         >
           <span class="sheen" aria-hidden="true"></span>
-          <div class="flex items-center gap-3.5 relative z-10">
-            <div class="w-11 h-11 rounded-xl bg-white/15 backdrop-blur-sm flex items-center justify-center shrink-0 group-hover:scale-105 transition-transform">
-              <svg class="w-6 h-6 text-white" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <div class="flex items-center gap-3 relative z-10">
+            <div class="w-9 h-9 rounded-lg bg-white/15 backdrop-blur-sm flex items-center justify-center shrink-0 group-hover:scale-105 transition-transform">
+              <svg class="w-5 h-5 text-white" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
                 <path d="M20.52 3.48A11.86 11.86 0 0 0 12.07 0C5.5 0 .16 5.34.16 11.91c0 2.1.55 4.15 1.59 5.95L0 24l6.33-1.66a11.87 11.87 0 0 0 5.74 1.46h.01c6.57 0 11.91-5.34 11.91-11.91 0-3.18-1.24-6.17-3.47-8.41ZM12.08 21.8h-.01a9.88 9.88 0 0 1-5.04-1.38l-.36-.21-3.76.99 1-3.66-.24-.38a9.86 9.86 0 0 1-1.52-5.25c0-5.46 4.44-9.9 9.91-9.9 2.65 0 5.14 1.03 7.01 2.91a9.84 9.84 0 0 1 2.9 7.01c0 5.46-4.44 9.87-9.89 9.87Zm5.43-7.41c-.3-.15-1.76-.87-2.04-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.08-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.22 3.08.15.2 2.1 3.21 5.09 4.5.71.31 1.27.49 1.7.63.72.23 1.37.2 1.88.12.57-.09 1.76-.72 2.01-1.42.25-.7.25-1.29.17-1.42-.07-.12-.27-.2-.57-.35Z" />
               </svg>
             </div>
             <div class="text-left">
-              <div class="text-[15px] font-bold leading-tight">Escríbenos por WhatsApp</div>
-              <div class="text-xs text-emerald-100/90 mt-0.5 font-medium">+57 302 324 0333 · Cotiza tu idea</div>
+              <div class="text-sm font-bold leading-tight">Escríbenos por WhatsApp</div>
+              <div class="text-[11px] text-emerald-100/90 font-medium">+57 302 324 0333 · Cotiza tu idea</div>
             </div>
           </div>
-          <span class="relative z-10 w-8 h-8 rounded-full bg-white/15 flex items-center justify-center group-hover:translate-x-1 transition-transform">
-            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <span class="relative z-10 w-7 h-7 rounded-full bg-white/15 flex items-center justify-center group-hover:translate-x-0.5 transition-transform">
+            <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <path d="M5 12h14M13 5l7 7-7 7" />
             </svg>
           </span>
@@ -198,165 +191,130 @@
           href="https://www.instagram.com/arte.crearts?cnvx=MXdlaHdtZnl3amgyNw=="
           target="_blank"
           rel="noopener noreferrer"
-          class="action-card group flex items-center justify-between w-full p-3.5 rounded-2xl bg-crearts-mint/70 border border-crearts-mist/90 text-crearts-primary hover:bg-crearts-mint hover:border-crearts-primary/40 shadow-soft transition-all duration-300"
+          class="action-card group flex items-center justify-between w-full px-3 py-2.5 rounded-xl bg-crearts-mint/75 border border-crearts-mist/90 text-crearts-primary hover:bg-crearts-mint hover:border-crearts-primary/40 shadow-soft transition-all duration-300"
         >
-          <div class="flex items-center gap-3.5">
-            <div class="ig-icon-bg w-11 h-11 rounded-xl flex items-center justify-center shrink-0 text-white shadow-sm group-hover:scale-105 transition-transform">
-              <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <div class="flex items-center gap-3">
+            <div class="ig-icon-bg w-9 h-9 rounded-lg flex items-center justify-center shrink-0 text-white shadow-sm group-hover:scale-105 transition-transform">
+              <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                 <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
                 <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
                 <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
               </svg>
             </div>
             <div class="text-left">
-              <div class="text-[15px] font-bold text-crearts-primary leading-tight">Síguenos en Instagram</div>
-              <div class="text-xs text-crearts-sage mt-0.5 font-medium">@arte.crearts · Galería y proyectos</div>
+              <div class="text-sm font-bold text-crearts-primary leading-tight">Síguenos en Instagram</div>
+              <div class="text-[11px] text-crearts-sage font-medium">@arte.crearts · Galería y proyectos</div>
             </div>
           </div>
-          <span class="w-8 h-8 rounded-full bg-white text-crearts-primary flex items-center justify-center shadow-xs group-hover:translate-x-1 transition-transform">
-            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <span class="w-7 h-7 rounded-full bg-white text-crearts-primary flex items-center justify-center shadow-xs group-hover:translate-x-0.5 transition-transform">
+            <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <path d="M5 12h14M13 5l7 7-7 7" />
             </svg>
           </span>
         </a>
 
-        <!-- Secondary Utility Actions: Save Contact & Share -->
-        <div class="grid grid-cols-2 gap-2.5 pt-0.5">
+        <!-- Compact 3-Column Utility Row: Save Contact, Share & Portfolio PDF -->
+        <div class="grid grid-cols-3 gap-2">
           <button
             type="button"
             id="saveContactBtn"
-            class="flex items-center justify-center gap-2 py-3 px-3 rounded-xl bg-white border border-crearts-mist text-crearts-primary text-[13px] font-semibold hover:bg-crearts-mint/60 hover:border-crearts-primary/40 active:scale-[0.98] transition-all cursor-pointer"
+            class="flex items-center justify-center gap-1.5 py-2 px-2 rounded-xl bg-white border border-crearts-mist text-crearts-primary text-[11.5px] font-semibold hover:bg-crearts-mint/60 hover:border-crearts-primary/40 active:scale-[0.98] transition-all cursor-pointer"
           >
-            <svg class="w-4 h-4 text-crearts-medium" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <svg class="w-3.5 h-3.5 text-crearts-medium shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" />
               <circle cx="9" cy="7" r="4" />
               <line x1="19" y1="8" x2="19" y2="14" />
               <line x1="22" y1="11" x2="16" y2="11" />
             </svg>
-            Guardar contacto
+            <span>Guardar</span>
           </button>
 
           <button
             type="button"
             data-open-share
-            class="flex items-center justify-center gap-2 py-3 px-3 rounded-xl bg-crearts-primary/10 border border-crearts-primary/20 text-crearts-primary text-[13px] font-semibold hover:bg-crearts-primary hover:text-white active:scale-[0.98] transition-all cursor-pointer"
+            class="flex items-center justify-center gap-1.5 py-2 px-2 rounded-xl bg-crearts-primary text-white text-[11.5px] font-semibold hover:bg-crearts-dark active:scale-[0.98] transition-all shadow-xs cursor-pointer"
           >
-            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <svg class="w-3.5 h-3.5 text-crearts-sky shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <circle cx="18" cy="5" r="3" />
               <circle cx="6" cy="12" r="3" />
               <circle cx="18" cy="19" r="3" />
               <line x1="8.59" y1="13.51" x2="15.42" y2="17.49" />
               <line x1="15.41" y1="6.51" x2="8.59" y2="10.49" />
             </svg>
-            Compartir tarjeta
+            <span>Compartir</span>
           </button>
-        </div>
-      </div>
 
-      <!-- Interactive Portfolio Highlights Section -->
-      <div class="mt-7 text-left animate-fade-up delay-3">
-        <div class="flex items-center justify-between mb-3">
-          <h2 class="font-display text-xs font-bold uppercase tracking-[0.18em] text-crearts-sage">
-            Catálogo de Creación
-          </h2>
           <a
             href="assets/Portafolio_Crearts_v5.pdf"
             target="_blank"
             rel="noopener noreferrer"
-            class="inline-flex items-center gap-1 text-xs font-semibold text-crearts-primary hover:text-crearts-sky transition-colors"
+            class="flex items-center justify-center gap-1.5 py-2 px-2 rounded-xl bg-white border border-crearts-mist text-crearts-primary text-[11.5px] font-semibold hover:bg-crearts-mint/60 hover:border-crearts-primary/40 active:scale-[0.98] transition-all"
           >
-            <span>Ver PDF</span>
-            <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
-              <polyline points="15 3 21 3 21 9" />
-              <line x1="10" y1="14" x2="21" y2="3" />
+            <svg class="w-3.5 h-3.5 text-crearts-medium shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+              <polyline points="14 2 14 8 20 8" />
             </svg>
+            <span>Catálogo</span>
           </a>
         </div>
+      </div>
 
+      <!-- Compact Interactive Portfolio Section -->
+      <div class="mt-3.5 text-left animate-fade-up delay-3">
         <!-- Category Tabs -->
-        <div class="grid grid-cols-3 gap-1.5 p-1 rounded-xl bg-crearts-mint/80 border border-crearts-mist/60" role="tablist" aria-label="Líneas de creación Crearts">
-          <button type="button" role="tab" aria-selected="true" data-tab="personalizadas" class="service-tab active py-2 px-2 rounded-lg text-[11px] font-bold transition-all cursor-pointer">
+        <div class="grid grid-cols-3 gap-1 p-1 rounded-xl bg-crearts-mint/80 border border-crearts-mist/60" role="tablist" aria-label="Líneas de creación Crearts">
+          <button type="button" role="tab" aria-selected="true" data-tab="personalizadas" class="service-tab active py-1.5 px-1.5 rounded-lg text-[10.5px] font-bold transition-all cursor-pointer">
             Personalizadas
           </button>
-          <button type="button" role="tab" aria-selected="false" data-tab="culturapop" class="service-tab py-2 px-2 rounded-lg text-[11px] font-bold transition-all cursor-pointer">
+          <button type="button" role="tab" aria-selected="false" data-tab="culturapop" class="service-tab py-1.5 px-1.5 rounded-lg text-[10.5px] font-bold transition-all cursor-pointer">
             Cultura Pop
           </button>
-          <button type="button" role="tab" aria-selected="false" data-tab="corporativo" class="service-tab py-2 px-2 rounded-lg text-[11px] font-bold transition-all cursor-pointer">
+          <button type="button" role="tab" aria-selected="false" data-tab="corporativo" class="service-tab py-1.5 px-1.5 rounded-lg text-[10.5px] font-bold transition-all cursor-pointer">
             Marcas & NFC
           </button>
         </div>
 
         <!-- Tab Content Panel -->
-        <div id="servicePanel" class="mt-3 p-4 rounded-2xl bg-gradient-to-br from-crearts-mint/65 to-white border border-crearts-mist/80 transition-all">
-          <!-- Dynamically populated by app.js, with default SEO fallback -->
-          <div class="flex items-start justify-between gap-2">
+        <div id="servicePanel" class="mt-2 p-3 rounded-xl bg-gradient-to-br from-crearts-mint/65 to-white border border-crearts-mist/80 transition-all">
+          <div class="flex items-center justify-between gap-2">
             <div>
-              <span class="text-[10px] font-bold tracking-[0.16em] uppercase text-crearts-sky">01 · Personas & Mascotas</span>
-              <h3 class="font-display text-base font-bold text-crearts-primary mt-0.5">Piezas Personalizadas</h3>
+              <span class="text-[9.5px] font-bold tracking-[0.14em] uppercase text-crearts-sky">01 · Personas & Mascotas</span>
+              <h3 class="font-display text-sm font-bold text-crearts-primary leading-tight">Piezas Personalizadas</h3>
             </div>
+            <a
+              href="https://wa.me/573023240333?text=Hola%20Crearts%2C%20quiero%20cotizar%20una%20pieza%20personalizada%203D."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-crearts-primary/10 text-[10.5px] font-bold text-crearts-primary hover:bg-crearts-primary hover:text-white transition-colors shrink-0"
+            >
+              Cotizar
+              <svg class="w-3 h-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14M13 5l7 7-7 7" />
+              </svg>
+            </a>
           </div>
-          <p class="mt-1.5 text-xs leading-relaxed text-slate-600">
-            Transformamos fotografías de personas, parejas, familias y mascotas en piezas físicas impresas en 3D y pintadas a mano.
+          <p class="mt-1 text-[11px] leading-snug text-slate-600">
+            Transformamos fotografías de personas, parejas y mascotas en figuras 3D pintadas a mano.
           </p>
-          <div class="mt-3 flex flex-wrap gap-1.5">
+          <div class="mt-2 flex flex-wrap gap-1">
             <span class="chip">Estilo Hirono</span>
             <span class="chip">Estilo Chibi</span>
             <span class="chip">Estilo Funko</span>
             <span class="chip">Estilo Real</span>
           </div>
-          <a
-            href="https://wa.me/573023240333?text=Hola%20Crearts%2C%20quiero%20cotizar%20una%20pieza%20personalizada%203D."
-            target="_blank"
-            rel="noopener noreferrer"
-            class="mt-3.5 inline-flex items-center gap-1.5 text-xs font-bold text-crearts-primary hover:text-crearts-emerald transition-colors"
-          >
-            Cotizar esta línea por WhatsApp
-            <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <path d="M5 12h14M13 5l7 7-7 7" />
-            </svg>
-          </a>
         </div>
       </div>
 
-      <!-- Full Portfolio Banner CTA -->
-      <div class="mt-4 animate-fade-up delay-4">
-        <a
-          href="assets/Portafolio_Crearts_v5.pdf"
-          target="_blank"
-          rel="noopener noreferrer"
-          class="flex items-center justify-between w-full py-3 px-4 rounded-2xl bg-crearts-primary text-white hover:bg-crearts-dark transition-colors shadow-sm group"
-        >
-          <div class="flex items-center gap-3">
-            <span class="w-8 h-8 rounded-lg bg-white/10 flex items-center justify-center text-crearts-sky">
-              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
-                <polyline points="14 2 14 8 20 8" />
-                <line x1="16" y1="13" x2="8" y2="13" />
-                <line x1="16" y1="17" x2="8" y2="17" />
-              </svg>
-            </span>
-            <div class="text-left">
-              <div class="text-xs font-bold tracking-[0.14em] uppercase">Catálogo Completo</div>
-              <div class="text-[11px] text-crearts-mist">Explora nuestro portafolio Crearts (PDF)</div>
-            </div>
-          </div>
-          <svg class="w-4 h-4 text-crearts-sky group-hover:translate-x-0.5 transition-transform" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <path d="M5 12h14M13 5l7 7-7 7" />
-          </svg>
-        </a>
-      </div>
-
-      <!-- Quick Contact Bar + Brand Quote Footer -->
-      <footer class="mt-6 pt-5 border-t border-crearts-mist/70 animate-fade-up delay-4">
-        <div class="flex flex-wrap items-center justify-center gap-2 text-xs">
+      <!-- Compact Footer -->
+      <footer class="mt-3 pt-2.5 border-t border-crearts-mist/70 animate-fade-up delay-4">
+        <div class="flex items-center justify-center gap-2 text-[11px]">
           <button
             type="button"
             id="copyPhoneBtn"
-            class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-crearts-mint/80 text-crearts-primary font-semibold hover:bg-crearts-primary hover:text-white transition-colors cursor-pointer"
+            class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-crearts-mint/80 text-crearts-primary font-semibold hover:bg-crearts-primary hover:text-white transition-colors cursor-pointer"
             title="Copiar número de WhatsApp"
           >
-            <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <svg class="w-3 h-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
             </svg>
             302 324 0333
@@ -366,20 +324,20 @@
             href="https://www.instagram.com/arte.crearts?cnvx=MXdlaHdtZnl3amgyNw=="
             target="_blank"
             rel="noopener noreferrer"
-            class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-crearts-mint/80 text-crearts-primary font-semibold hover:bg-crearts-primary hover:text-white transition-colors"
+            class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-crearts-mint/80 text-crearts-primary font-semibold hover:bg-crearts-primary hover:text-white transition-colors"
           >
             @arte.crearts
           </a>
         </div>
 
-        <blockquote class="mt-4 text-[11px] italic text-crearts-sage/90 leading-relaxed px-2">
+        <blockquote class="mt-2 text-[10px] italic text-crearts-sage/90 leading-tight">
           «No hay camino demasiado largo para un elefante que quiere llegar a su destino.»
         </blockquote>
       </footer>
     </section>
 
     <!-- Bottom Portfolio Sky Divider Line -->
-    <div class="h-1 w-full bg-gradient-to-r from-crearts-primary via-crearts-sage to-crearts-sky" aria-hidden="true"></div>
+    <div class="h-1 w-full shrink-0 bg-gradient-to-r from-crearts-primary via-crearts-sage to-crearts-sky" aria-hidden="true"></div>
   </main>
 
   <!-- Share & QR Modal -->
