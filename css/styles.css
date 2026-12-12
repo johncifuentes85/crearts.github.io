@@ -1,0 +1,248 @@
+/* ==========================================================================
+   CREARTS · Virtual Business Card Custom Styles
+   Brand palette extracted from Portafolio_Crearts_v5.pdf:
+   Primary Teal Green: #0f474b | Deep: #092e31 | Sage: #477073
+   Mist: #c7d7d9 | Ice Mint: #e8f1f2 | Accent Sky: #38b6ff
+   ========================================================================== */
+
+:root {
+  --crearts-dark: #092e31;
+  --crearts-primary: #0f474b;
+  --crearts-medium: #1c6368;
+  --crearts-sage: #477073;
+  --crearts-emerald: #158068;
+  --crearts-mist: #c7d7d9;
+  --crearts-mint: #e8f1f2;
+  --crearts-sky: #38b6ff;
+}
+
+/* Serene Atmospheric Brand Backdrop */
+body {
+  background:
+    radial-gradient(circle at 12% 10%, rgba(56, 182, 255, 0.14), transparent 40%),
+    radial-gradient(circle at 88% 85%, rgba(15, 71, 75, 0.2), transparent 45%),
+    linear-gradient(155deg, #0b3438 0%, #0f474b 48%, #16595e 100%);
+  position: relative;
+  overflow-x: hidden;
+}
+
+.bg-ambient {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+  overflow: hidden;
+}
+
+.ambient-orb {
+  position: absolute;
+  border-radius: 9999px;
+  filter: blur(70px);
+  opacity: 0.42;
+}
+
+.orb-1 {
+  width: 340px;
+  height: 340px;
+  top: -110px;
+  left: -80px;
+  background: #38b6ff;
+}
+
+.orb-2 {
+  width: 380px;
+  height: 380px;
+  bottom: -140px;
+  right: -100px;
+  background: #1a8a7d;
+}
+
+.orb-3 {
+  width: 220px;
+  height: 220px;
+  top: 42%;
+  right: 12%;
+  background: #477073;
+  opacity: 0.25;
+}
+
+/* Main Card Shell */
+.card-shell {
+  z-index: 1;
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.35s ease;
+}
+
+.hero-art {
+  transform: scale(1.03);
+  transition: transform 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.card-shell:hover .hero-art {
+  transform: scale(1.07);
+}
+
+/* Glass Buttons over Hero Artwork */
+.icon-glass-btn {
+  background: rgba(255, 255, 255, 0.88);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(15, 71, 75, 0.14);
+  box-shadow: 0 4px 14px rgba(9, 46, 49, 0.12);
+}
+
+/* Logo Avatar Ring */
+.logo-ring {
+  position: relative;
+  border: 2px solid rgba(232, 241, 242, 0.95);
+}
+
+/* Instagram Badge Gradient (balanced for green brand card) */
+.ig-icon-bg {
+  background: linear-gradient(135deg, #0f474b 0%, #1c6368 48%, #38b6ff 100%);
+}
+
+/* Interactive Card Sheen on Primary CTA */
+.action-card {
+  position: relative;
+}
+
+.action-card:hover {
+  transform: translateY(-2px);
+}
+
+.action-card:active {
+  transform: translateY(0) scale(0.99);
+}
+
+.sheen {
+  position: absolute;
+  top: 0;
+  left: -120%;
+  width: 60%;
+  height: 100%;
+  background: linear-gradient(
+    110deg,
+    transparent 0%,
+    rgba(255, 255, 255, 0.22) 50%,
+    transparent 100%
+  );
+  transform: skewX(-20deg);
+  transition: left 0.7s ease;
+  pointer-events: none;
+}
+
+.action-card:hover .sheen {
+  left: 160%;
+}
+
+/* Service Tabs */
+.service-tab,
+.qr-mode-btn {
+  color: var(--crearts-sage);
+  background: transparent;
+}
+
+.service-tab:hover:not(.active),
+.qr-mode-btn:hover:not(.active) {
+  color: var(--crearts-primary);
+  background: rgba(255, 255, 255, 0.55);
+}
+
+.service-tab.active,
+.qr-mode-btn.active {
+  background: var(--crearts-primary);
+  color: #ffffff;
+  box-shadow: 0 4px 12px -2px rgba(15, 71, 75, 0.35);
+}
+
+/* Service Tag Chips */
+.chip {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.25rem 0.65rem;
+  border-radius: 9999px;
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--crearts-primary);
+  background: #ffffff;
+  border: 1px solid var(--crearts-mist);
+}
+
+/* Entrance Animations */
+@keyframes popIn {
+  from {
+    opacity: 0;
+    transform: scale(0.88) translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-pop {
+  animation: popIn 0.55s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.animate-fade-up {
+  animation: fadeUp 0.55s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.delay-1 { animation-delay: 0.08s; }
+.delay-2 { animation-delay: 0.16s; }
+.delay-3 { animation-delay: 0.24s; }
+.delay-4 { animation-delay: 0.32s; }
+
+/* Share Modal Transitions */
+.modal-backdrop {
+  opacity: 0;
+  transition: opacity 0.22s ease;
+}
+
+.modal-backdrop.is-open {
+  display: flex;
+  opacity: 1;
+}
+
+.modal-sheet {
+  transform: translateY(28px) scale(0.98);
+  transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.modal-backdrop.is-open .modal-sheet {
+  transform: translateY(0) scale(1);
+}
+
+/* Toast Notification */
+#toast {
+  transition: opacity 0.24s ease, transform 0.24s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.toast-hidden {
+  opacity: 0;
+  transform: translate(-50%, 16px);
+}
+
+.toast-visible {
+  opacity: 1;
+  transform: translate(-50%, 0);
+}
+
+/* Respect Reduced Motion Preferences */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
